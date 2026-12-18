@@ -1,0 +1,116 @@
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.exe
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.deps.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.dev.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.dll
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.AssemblyReference.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FrqvsDlg.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.GenerateResource.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfoInputs.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfo.cs
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.CoreCompileInputs.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.dll
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 1\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.genruntimeconfig.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.exe
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.deps.json
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.json
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.dev.json
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csprojAssemblyReference.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FrqvsDlg.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.SIZE.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.GenerateResource.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfoInputs.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfo.cs
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.CoreCompileInputs.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.genruntimeconfig.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.C.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.L.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.R.resources
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.exe
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.deps.json
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.json
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.dev.json
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Алексей\Desktop\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csprojAssemblyReference.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.C.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FrqvsDlg.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.L.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.R.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.SIZE.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.GenerateResource.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfoInputs.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfo.cs
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.CoreCompileInputs.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.genruntimeconfig.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.RED.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.exe
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.deps.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.dev.json
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.dll
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.AssemblyReference.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.C.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FILE.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FrqvsDlg.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.L.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.R.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.RED.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.SIZE.resources
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.GenerateResource.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfoInputs.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfo.cs
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.CoreCompileInputs.cache
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.dll
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\A\Desktop\7 семестр\Моделирование непрерывных систем\лаб 4\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.genruntimeconfig.cache
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FILE.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.RED.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.F.resources
+C:\Users\Ксения Лучкова\source\repos\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.IO.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.F.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FILE.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Form1.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.INT.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.IO.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csprojAssemblyReference.cache
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.C.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.F.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FILE.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Form1.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.FrqvsDlg.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.INT.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.IO.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.L.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.R.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.RED.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.SIZE.resources
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.GenerateResource.cache
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfoInputs.cache
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.AssemblyInfo.cs
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.csproj.CoreCompileInputs.cache
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.exe
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.deps.json
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.json
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.runtimeconfig.dev.json
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.dll
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\bin\Debug\netcoreapp3.1\ILS.pdb
+C:\Users\Ксения Лучкова\OneDrive\Документы\8 семестр\АСП\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.genruntimeconfig.cache
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Neu.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Nji.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Noui.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.Ntu.resources
+C:\Users\Алексей\Desktop\ILS\ILS\obj\Debug\netcoreapp3.1\ILS.OU.resources
